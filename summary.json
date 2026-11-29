@@ -1,11 +1,11 @@
 {
- "generated": "2026-11-29T06:57:29+01:00",
+ "generated": "2026-11-29T10:26:20+01:00",
  "today": "2026-11-29",
  "stages": {
   "scout": "ok",
   "analyst": "ok",
   "builder": "ok",
-  "brief": "pending"
+  "brief": "ok"
  },
  "raw_records_latest": 256,
  "raw_file": "2026-11-29.jsonl",

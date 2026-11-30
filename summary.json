@@ -1,18 +1,18 @@
 {
- "generated": "2026-11-29T10:26:20+01:00",
- "today": "2026-11-29",
+ "generated": "2026-11-30T05:23:19+01:00",
+ "today": "2026-11-30",
  "stages": {
   "scout": "ok",
   "analyst": "ok",
   "builder": "ok",
-  "brief": "ok"
+  "brief": "pending"
  },
- "raw_records_latest": 256,
- "raw_file": "2026-11-29.jsonl",
+ "raw_records_latest": 444,
+ "raw_file": "2026-11-30.jsonl",
  "pains_in_db": 9,
  "pains_kept_latest": 0,
  "ideas_pitched_total": 9,
- "latest_brief": "2026-11-29",
+ "latest_brief": "2026-11-30",
  "top_pains": [
   {
    "title": "Kleine Handwerker/Freelancer zahlen für mobile Rechnungs-Apps mit Abo-Fallen, Bugs und ohne Support",
@@ -43,32 +43,32 @@
  "sources_ok": 19,
  "sources_total": 23,
  "quality_latest": {
-  "date": "2026-11-29",
-  "raw_records": 256,
-  "unique": 256,
-  "useful": 244,
-  "useful_share": 0.953,
+  "date": "2026-11-30",
+  "raw_records": 444,
+  "unique": 444,
+  "useful": 430,
+  "useful_share": 0.968,
   "near_duplicates": 0,
-  "digest_shown": 25,
-  "evidence_used": 8,
-  "digest_shown_share": 0.102,
-  "evidence_used_share": 0.033
+  "digest_shown": 69,
+  "evidence_used": 22,
+  "digest_shown_share": 0.16,
+  "evidence_used_share": 0.051
  },
  "recurring_pains": [
   {
    "id": "subscription-trial-forgot-cancel",
-   "nights_seen": 27,
+   "nights_seen": 26,
    "trend": "stabil"
-  },
-  {
-   "id": "gallery-app-forced-ads",
-   "nights_seen": 21,
-   "trend": "verschwunden"
   },
   {
    "id": "travel-platform-cancellation-charge",
-   "nights_seen": 21,
-   "trend": "stabil"
+   "nights_seen": 24,
+   "trend": "verschwunden"
+  },
+  {
+   "id": "gallery-app-forced-ads",
+   "nights_seen": 20,
+   "trend": "verschwunden"
   },
   {
    "id": "etsy-seller-app-buggy",
@@ -77,32 +77,32 @@
   },
   {
    "id": "gallery-photos-disappear-android",
-   "nights_seen": 16,
+   "nights_seen": 15,
    "trend": "stabil"
   },
   {
    "id": "smb-ads-money-wasted",
    "nights_seen": 14,
-   "trend": "verschwunden"
-  },
-  {
-   "id": "smarthome-app-update-broken-de",
-   "nights_seen": 14,
-   "trend": "stabil"
-  },
-  {
-   "id": "smb-payment-processing-fees",
-   "nights_seen": 13,
    "trend": "stabil"
   },
   {
    "id": "shop-app-order-tracking-broken",
-   "nights_seen": 12,
-   "trend": "verschwunden"
+   "nights_seen": 13,
+   "trend": "steigend"
+  },
+  {
+   "id": "smarthome-app-update-broken-de",
+   "nights_seen": 13,
+   "trend": "steigend"
   },
   {
    "id": "google-calendar-icon-date-widget-bug",
-   "nights_seen": 12,
+   "nights_seen": 13,
+   "trend": "steigend"
+  },
+  {
+   "id": "smb-payment-processing-fees",
+   "nights_seen": 13,
    "trend": "stabil"
   }
  ],

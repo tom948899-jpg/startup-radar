@@ -1,14 +1,14 @@
 {
- "generated": "2026-12-03T06:55:23+01:00",
- "today": "2026-12-03",
+ "generated": "2026-12-04T06:59:00+01:00",
+ "today": "2026-12-04",
  "stages": {
   "scout": "partial",
-  "analyst": "ok",
-  "builder": "ok",
-  "brief": "pending"
+  "analyst": "pending",
+  "builder": "pending",
+  "brief": "started"
  },
- "raw_records_latest": 24,
- "raw_file": "2026-12-03.jsonl",
+ "raw_records_latest": 179,
+ "raw_file": "2026-12-04.jsonl",
  "pains_in_db": 9,
  "pains_kept_latest": 0,
  "ideas_pitched_total": 9,
@@ -43,42 +43,37 @@
  "sources_ok": 19,
  "sources_total": 23,
  "quality_latest": {
-  "date": "2026-12-03",
-  "raw_records": 24,
-  "unique": 24,
-  "useful": 22,
-  "useful_share": 0.917,
+  "date": "2026-12-04",
+  "raw_records": 179,
+  "unique": 179,
+  "useful": 162,
+  "useful_share": 0.905,
   "near_duplicates": 0,
-  "digest_shown": 5,
-  "evidence_used": 2,
-  "digest_shown_share": 0.227,
-  "evidence_used_share": 0.091
+  "digest_shown": 31,
+  "evidence_used": null,
+  "digest_shown_share": 0.191,
+  "evidence_used_share": null
  },
  "recurring_pains": [
   {
    "id": "subscription-trial-forgot-cancel",
-   "nights_seen": 26,
-   "trend": "verschwunden"
+   "nights_seen": 25,
+   "trend": "stabil"
+  },
+  {
+   "id": "travel-platform-cancellation-charge",
+   "nights_seen": 23,
+   "trend": "stabil"
   },
   {
    "id": "gallery-app-forced-ads",
    "nights_seen": 17,
-   "trend": "verschwunden"
-  },
-  {
-   "id": "appfolio-mobile-forced-relogin",
-   "nights_seen": 16,
    "trend": "stabil"
   },
   {
-   "id": "etsy-seller-app-buggy",
+   "id": "appfolio-mobile-forced-relogin",
    "nights_seen": 15,
-   "trend": "steigend"
-  },
-  {
-   "id": "smarthome-app-update-broken-de",
-   "nights_seen": 14,
-   "trend": "verschwunden"
+   "trend": "stabil"
   },
   {
    "id": "gallery-photos-disappear-android",
@@ -86,9 +81,14 @@
    "trend": "stabil"
   },
   {
-   "id": "shop-app-order-tracking-broken",
-   "nights_seen": 12,
-   "trend": "verschwunden"
+   "id": "smarthome-app-update-broken-de",
+   "nights_seen": 13,
+   "trend": "stabil"
+  },
+  {
+   "id": "google-calendar-tasks-unhide-bug",
+   "nights_seen": 13,
+   "trend": "stabil"
   },
   {
    "id": "smb-ads-money-wasted",
@@ -101,7 +101,7 @@
    "trend": "stabil"
   },
   {
-   "id": "budget-app-sync-forecast",
+   "id": "shop-app-order-tracking-broken",
    "nights_seen": 11,
    "trend": "verschwunden"
   }

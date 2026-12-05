@@ -1,18 +1,18 @@
 {
- "generated": "2026-12-04T06:59:02+01:00",
- "today": "2026-12-04",
+ "generated": "2026-12-05T05:24:38+01:00",
+ "today": "2026-12-05",
  "stages": {
   "scout": "partial",
-  "analyst": "pending",
-  "builder": "pending",
-  "brief": "started"
+  "analyst": "ok",
+  "builder": "ok",
+  "brief": "pending"
  },
- "raw_records_latest": 179,
- "raw_file": "2026-12-04.jsonl",
+ "raw_records_latest": 44,
+ "raw_file": "2026-12-05.jsonl",
  "pains_in_db": 9,
  "pains_kept_latest": 0,
  "ideas_pitched_total": 9,
- "latest_brief": "2026-12-03",
+ "latest_brief": "2026-12-05",
  "top_pains": [
   {
    "title": "Kleine Handwerker/Freelancer zahlen für mobile Rechnungs-Apps mit Abo-Fallen, Bugs und ohne Support",
@@ -43,27 +43,27 @@
  "sources_ok": 19,
  "sources_total": 23,
  "quality_latest": {
-  "date": "2026-12-04",
-  "raw_records": 179,
-  "unique": 179,
-  "useful": 162,
-  "useful_share": 0.905,
+  "date": "2026-12-05",
+  "raw_records": 44,
+  "unique": 44,
+  "useful": 44,
+  "useful_share": 1.0,
   "near_duplicates": 0,
-  "digest_shown": 31,
-  "evidence_used": null,
-  "digest_shown_share": 0.191,
-  "evidence_used_share": null
+  "digest_shown": 1,
+  "evidence_used": 0,
+  "digest_shown_share": 0.023,
+  "evidence_used_share": 0.0
  },
  "recurring_pains": [
   {
    "id": "subscription-trial-forgot-cancel",
    "nights_seen": 25,
-   "trend": "stabil"
+   "trend": "verschwunden"
   },
   {
    "id": "travel-platform-cancellation-charge",
-   "nights_seen": 23,
-   "trend": "stabil"
+   "nights_seen": 22,
+   "trend": "verschwunden"
   },
   {
    "id": "gallery-app-forced-ads",
@@ -83,7 +83,7 @@
   {
    "id": "smarthome-app-update-broken-de",
    "nights_seen": 13,
-   "trend": "stabil"
+   "trend": "verschwunden"
   },
   {
    "id": "google-calendar-tasks-unhide-bug",
@@ -91,19 +91,19 @@
    "trend": "stabil"
   },
   {
-   "id": "smb-ads-money-wasted",
-   "nights_seen": 12,
+   "id": "ecommerce-wismo-repetitive",
+   "nights_seen": 11,
    "trend": "stabil"
   },
   {
    "id": "smb-payment-processing-fees",
-   "nights_seen": 12,
+   "nights_seen": 11,
    "trend": "stabil"
   },
   {
-   "id": "shop-app-order-tracking-broken",
+   "id": "smb-ads-money-wasted",
    "nights_seen": 11,
-   "trend": "verschwunden"
+   "trend": "stabil"
   }
  ],
  "pipeline": {

@@ -1,18 +1,18 @@
 {
- "generated": "2026-12-07T06:53:23+01:00",
- "today": "2026-12-07",
+ "generated": "2026-12-08T05:17:02+01:00",
+ "today": "2026-12-08",
  "stages": {
   "scout": "partial",
   "analyst": "ok",
   "builder": "ok",
   "brief": "pending"
  },
- "raw_records_latest": 29,
- "raw_file": "2026-12-07.jsonl",
+ "raw_records_latest": 46,
+ "raw_file": "2026-12-08.jsonl",
  "pains_in_db": 9,
  "pains_kept_latest": 0,
  "ideas_pitched_total": 9,
- "latest_brief": "2026-12-07",
+ "latest_brief": "2026-12-08",
  "top_pains": [
   {
    "title": "Kleine Handwerker/Freelancer zahlen für mobile Rechnungs-Apps mit Abo-Fallen, Bugs und ohne Support",
@@ -43,22 +43,22 @@
  "sources_ok": 19,
  "sources_total": 23,
  "quality_latest": {
-  "date": "2026-12-07",
-  "raw_records": 29,
-  "unique": 29,
-  "useful": 29,
-  "useful_share": 1.0,
+  "date": "2026-12-08",
+  "raw_records": 46,
+  "unique": 46,
+  "useful": 45,
+  "useful_share": 0.978,
   "near_duplicates": 0,
   "digest_shown": 7,
-  "evidence_used": 2,
-  "digest_shown_share": 0.241,
-  "evidence_used_share": 0.069
+  "evidence_used": 3,
+  "digest_shown_share": 0.156,
+  "evidence_used_share": 0.067
  },
  "recurring_pains": [
   {
    "id": "subscription-trial-forgot-cancel",
    "nights_seen": 22,
-   "trend": "verschwunden"
+   "trend": "stabil"
   },
   {
    "id": "travel-platform-cancellation-charge",
@@ -66,12 +66,12 @@
    "trend": "stabil"
   },
   {
-   "id": "app-update-broke-settings",
-   "nights_seen": 19,
+   "id": "etsy-seller-app-buggy",
+   "nights_seen": 18,
    "trend": "stabil"
   },
   {
-   "id": "etsy-seller-app-buggy",
+   "id": "app-update-broke-settings",
    "nights_seen": 18,
    "trend": "stabil"
   },
@@ -88,7 +88,7 @@
   {
    "id": "smarthome-app-update-broken-de",
    "nights_seen": 13,
-   "trend": "verschwunden"
+   "trend": "stabil"
   },
   {
    "id": "google-calendar-tasks-unhide-bug",
@@ -96,12 +96,12 @@
    "trend": "stabil"
   },
   {
-   "id": "gallery-photos-disappear-android",
+   "id": "cleaning-gig-app-unpaid-jobs",
    "nights_seen": 11,
    "trend": "stabil"
   },
   {
-   "id": "cleaning-gig-app-unpaid-jobs",
+   "id": "smb-ads-money-wasted",
    "nights_seen": 11,
    "trend": "stabil"
   }

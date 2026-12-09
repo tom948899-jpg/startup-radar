@@ -1,18 +1,18 @@
 {
- "generated": "2026-12-08T06:55:06+01:00",
- "today": "2026-12-08",
+ "generated": "2026-12-09T05:21:34+01:00",
+ "today": "2026-12-09",
  "stages": {
-  "scout": "partial",
+  "scout": "ok",
   "analyst": "ok",
   "builder": "ok",
   "brief": "pending"
  },
- "raw_records_latest": 46,
- "raw_file": "2026-12-08.jsonl",
+ "raw_records_latest": 433,
+ "raw_file": "2026-12-09.jsonl",
  "pains_in_db": 9,
  "pains_kept_latest": 0,
  "ideas_pitched_total": 9,
- "latest_brief": "2026-12-08",
+ "latest_brief": "2026-12-09",
  "top_pains": [
   {
    "title": "Kleine Handwerker/Freelancer zahlen für mobile Rechnungs-Apps mit Abo-Fallen, Bugs und ohne Support",
@@ -43,42 +43,42 @@
  "sources_ok": 19,
  "sources_total": 23,
  "quality_latest": {
-  "date": "2026-12-08",
-  "raw_records": 46,
-  "unique": 46,
-  "useful": 45,
-  "useful_share": 0.978,
+  "date": "2026-12-09",
+  "raw_records": 433,
+  "unique": 433,
+  "useful": 390,
+  "useful_share": 0.901,
   "near_duplicates": 0,
-  "digest_shown": 7,
-  "evidence_used": 3,
-  "digest_shown_share": 0.156,
-  "evidence_used_share": 0.067
+  "digest_shown": 32,
+  "evidence_used": 16,
+  "digest_shown_share": 0.082,
+  "evidence_used_share": 0.041
  },
  "recurring_pains": [
   {
    "id": "subscription-trial-forgot-cancel",
    "nights_seen": 22,
-   "trend": "stabil"
+   "trend": "steigend"
   },
   {
    "id": "travel-platform-cancellation-charge",
+   "nights_seen": 21,
+   "trend": "stabil"
+  },
+  {
+   "id": "app-update-broke-settings",
    "nights_seen": 20,
    "trend": "stabil"
   },
   {
    "id": "etsy-seller-app-buggy",
-   "nights_seen": 18,
-   "trend": "stabil"
-  },
-  {
-   "id": "app-update-broke-settings",
-   "nights_seen": 18,
+   "nights_seen": 17,
    "trend": "stabil"
   },
   {
    "id": "gallery-app-forced-ads",
-   "nights_seen": 15,
-   "trend": "stabil"
+   "nights_seen": 16,
+   "trend": "steigend"
   },
   {
    "id": "appfolio-mobile-forced-relogin",
@@ -91,17 +91,17 @@
    "trend": "stabil"
   },
   {
-   "id": "google-calendar-tasks-unhide-bug",
-   "nights_seen": 11,
+   "id": "smb-ads-money-wasted",
+   "nights_seen": 12,
    "trend": "stabil"
+  },
+  {
+   "id": "gallery-photos-disappear-android",
+   "nights_seen": 11,
+   "trend": "steigend"
   },
   {
    "id": "cleaning-gig-app-unpaid-jobs",
-   "nights_seen": 11,
-   "trend": "stabil"
-  },
-  {
-   "id": "smb-ads-money-wasted",
    "nights_seen": 11,
    "trend": "stabil"
   }

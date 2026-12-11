@@ -1,18 +1,18 @@
 {
- "generated": "2026-12-10T06:59:54+01:00",
- "today": "2026-12-10",
+ "generated": "2026-12-11T05:18:10+01:00",
+ "today": "2026-12-11",
  "stages": {
-  "scout": "ok",
+  "scout": "started",
   "analyst": "ok",
   "builder": "ok",
   "brief": "pending"
  },
- "raw_records_latest": 895,
- "raw_file": "2026-12-10.jsonl",
+ "raw_records_latest": 116,
+ "raw_file": "2026-12-11.jsonl",
  "pains_in_db": 9,
  "pains_kept_latest": 0,
  "ideas_pitched_total": 9,
- "latest_brief": "2026-12-10",
+ "latest_brief": "2026-12-11",
  "top_pains": [
   {
    "title": "Kleine Handwerker/Freelancer zahlen für mobile Rechnungs-Apps mit Abo-Fallen, Bugs und ohne Support",
@@ -43,32 +43,32 @@
  "sources_ok": 19,
  "sources_total": 23,
  "quality_latest": {
-  "date": "2026-12-10",
-  "raw_records": 895,
-  "unique": 895,
-  "useful": 818,
-  "useful_share": 0.914,
+  "date": "2026-12-11",
+  "raw_records": 116,
+  "unique": 116,
+  "useful": 99,
+  "useful_share": 0.853,
   "near_duplicates": 0,
-  "digest_shown": 88,
-  "evidence_used": 27,
-  "digest_shown_share": 0.108,
-  "evidence_used_share": 0.033
+  "digest_shown": 11,
+  "evidence_used": 3,
+  "digest_shown_share": 0.111,
+  "evidence_used_share": 0.03
  },
  "recurring_pains": [
   {
    "id": "travel-platform-cancellation-charge",
-   "nights_seen": 22,
-   "trend": "steigend"
+   "nights_seen": 21,
+   "trend": "stabil"
   },
   {
    "id": "subscription-trial-forgot-cancel",
-   "nights_seen": 21,
-   "trend": "steigend"
+   "nights_seen": 20,
+   "trend": "stabil"
   },
   {
    "id": "app-update-broke-settings",
-   "nights_seen": 19,
-   "trend": "steigend"
+   "nights_seen": 18,
+   "trend": "stabil"
   },
   {
    "id": "etsy-seller-app-buggy",
@@ -82,11 +82,6 @@
   },
   {
    "id": "appfolio-mobile-forced-relogin",
-   "nights_seen": 15,
-   "trend": "steigend"
-  },
-  {
-   "id": "smarthome-app-update-broken-de",
    "nights_seen": 14,
    "trend": "stabil"
   },
@@ -96,14 +91,19 @@
    "trend": "stabil"
   },
   {
-   "id": "google-calendar-tasks-unhide-bug",
-   "nights_seen": 11,
-   "trend": "steigend"
+   "id": "smarthome-app-update-broken-de",
+   "nights_seen": 13,
+   "trend": "stabil"
   },
   {
-   "id": "ebay-kleinanzeigen-search-update-de",
+   "id": "google-calendar-tasks-unhide-bug",
    "nights_seen": 11,
    "trend": "stabil"
+  },
+  {
+   "id": "smb-payment-processing-fees",
+   "nights_seen": 11,
+   "trend": "steigend"
   }
  ],
  "pipeline": {

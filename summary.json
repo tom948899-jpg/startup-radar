@@ -1,18 +1,18 @@
 {
- "generated": "2026-12-13T10:26:56+01:00",
- "today": "2026-12-13",
+ "generated": "2026-12-14T05:15:49+01:00",
+ "today": "2026-12-14",
  "stages": {
   "scout": "ok",
   "analyst": "ok",
   "builder": "ok",
-  "brief": "ok"
+  "brief": "pending"
  },
- "raw_records_latest": 401,
- "raw_file": "2026-12-13.jsonl",
+ "raw_records_latest": 442,
+ "raw_file": "2026-12-14.jsonl",
  "pains_in_db": 9,
  "pains_kept_latest": 0,
  "ideas_pitched_total": 9,
- "latest_brief": "2026-12-13",
+ "latest_brief": "2026-12-14",
  "top_pains": [
   {
    "title": "Kleine Handwerker/Freelancer zahlen für mobile Rechnungs-Apps mit Abo-Fallen, Bugs und ohne Support",
@@ -43,42 +43,42 @@
  "sources_ok": 19,
  "sources_total": 23,
  "quality_latest": {
-  "date": "2026-12-13",
-  "raw_records": 401,
-  "unique": 401,
-  "useful": 333,
-  "useful_share": 0.83,
+  "date": "2026-12-14",
+  "raw_records": 442,
+  "unique": 442,
+  "useful": 401,
+  "useful_share": 0.907,
   "near_duplicates": 0,
-  "digest_shown": 44,
-  "evidence_used": 5,
-  "digest_shown_share": 0.132,
-  "evidence_used_share": 0.015
+  "digest_shown": 60,
+  "evidence_used": 11,
+  "digest_shown_share": 0.15,
+  "evidence_used_share": 0.027
  },
  "recurring_pains": [
   {
    "id": "subscription-trial-forgot-cancel",
    "nights_seen": 20,
-   "trend": "steigend"
-  },
-  {
-   "id": "app-update-broke-settings",
-   "nights_seen": 19,
-   "trend": "stabil"
+   "trend": "verschwunden"
   },
   {
    "id": "travel-platform-cancellation-charge",
-   "nights_seen": 17,
+   "nights_seen": 20,
+   "trend": "stabil"
+  },
+  {
+   "id": "app-update-broke-settings",
+   "nights_seen": 20,
    "trend": "steigend"
   },
   {
    "id": "gallery-app-forced-ads",
-   "nights_seen": 16,
+   "nights_seen": 17,
    "trend": "steigend"
   },
   {
-   "id": "appfolio-mobile-forced-relogin",
+   "id": "smarthome-app-update-broken-de",
    "nights_seen": 15,
-   "trend": "stabil"
+   "trend": "steigend"
   },
   {
    "id": "etsy-seller-app-buggy",
@@ -86,24 +86,24 @@
    "trend": "stabil"
   },
   {
-   "id": "smarthome-app-update-broken-de",
+   "id": "gallery-photos-disappear-android",
    "nights_seen": 14,
    "trend": "steigend"
   },
   {
-   "id": "gallery-photos-disappear-android",
-   "nights_seen": 13,
+   "id": "appfolio-mobile-forced-relogin",
+   "nights_seen": 14,
    "trend": "stabil"
   },
   {
    "id": "smb-ads-money-wasted",
-   "nights_seen": 12,
-   "trend": "stabil"
+   "nights_seen": 13,
+   "trend": "steigend"
   },
   {
-   "id": "planner-daily-repeat-paywall",
-   "nights_seen": 11,
-   "trend": "stabil"
+   "id": "cleaning-gig-app-unpaid-jobs",
+   "nights_seen": 12,
+   "trend": "steigend"
   }
  ],
  "pipeline": {

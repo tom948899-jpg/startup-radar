@@ -1,18 +1,18 @@
 {
- "generated": "2026-12-15T06:55:56+01:00",
- "today": "2026-12-15",
+ "generated": "2026-12-16T05:16:46+01:00",
+ "today": "2026-12-16",
  "stages": {
   "scout": "ok",
   "analyst": "ok",
   "builder": "ok",
   "brief": "pending"
  },
- "raw_records_latest": 300,
- "raw_file": "2026-12-15.jsonl",
+ "raw_records_latest": 849,
+ "raw_file": "2026-12-16.jsonl",
  "pains_in_db": 9,
  "pains_kept_latest": 0,
  "ideas_pitched_total": 9,
- "latest_brief": "2026-12-15",
+ "latest_brief": "2026-12-16",
  "top_pains": [
   {
    "title": "Kleine Handwerker/Freelancer zahlen für mobile Rechnungs-Apps mit Abo-Fallen, Bugs und ohne Support",
@@ -43,41 +43,41 @@
  "sources_ok": 19,
  "sources_total": 23,
  "quality_latest": {
-  "date": "2026-12-15",
-  "raw_records": 300,
-  "unique": 300,
-  "useful": 288,
-  "useful_share": 0.96,
+  "date": "2026-12-16",
+  "raw_records": 849,
+  "unique": 849,
+  "useful": 831,
+  "useful_share": 0.979,
   "near_duplicates": 0,
-  "digest_shown": 39,
-  "evidence_used": 9,
-  "digest_shown_share": 0.135,
+  "digest_shown": 80,
+  "evidence_used": 26,
+  "digest_shown_share": 0.096,
   "evidence_used_share": 0.031
  },
  "recurring_pains": [
   {
-   "id": "app-update-broke-settings",
+   "id": "subscription-trial-forgot-cancel",
    "nights_seen": 20,
    "trend": "stabil"
   },
   {
-   "id": "subscription-trial-forgot-cancel",
-   "nights_seen": 19,
-   "trend": "verschwunden"
+   "id": "app-update-broke-settings",
+   "nights_seen": 20,
+   "trend": "steigend"
   },
   {
    "id": "travel-platform-cancellation-charge",
    "nights_seen": 19,
-   "trend": "verschwunden"
+   "trend": "steigend"
   },
   {
    "id": "gallery-app-forced-ads",
    "nights_seen": 17,
-   "trend": "verschwunden"
+   "trend": "steigend"
   },
   {
    "id": "smarthome-app-update-broken-de",
-   "nights_seen": 16,
+   "nights_seen": 17,
    "trend": "stabil"
   },
   {
@@ -86,24 +86,24 @@
    "trend": "stabil"
   },
   {
+   "id": "appfolio-mobile-forced-relogin",
+   "nights_seen": 14,
+   "trend": "steigend"
+  },
+  {
    "id": "gallery-photos-disappear-android",
+   "nights_seen": 14,
+   "trend": "steigend"
+  },
+  {
+   "id": "google-calendar-notification-bugs",
    "nights_seen": 13,
-   "trend": "verschwunden"
+   "trend": "stabil"
   },
   {
    "id": "smb-ads-money-wasted",
    "nights_seen": 13,
-   "trend": "stabil"
-  },
-  {
-   "id": "appfolio-mobile-forced-relogin",
-   "nights_seen": 13,
-   "trend": "stabil"
-  },
-  {
-   "id": "shop-app-order-tracking-broken",
-   "nights_seen": 11,
-   "trend": "stabil"
+   "trend": "steigend"
   }
  ],
  "pipeline": {

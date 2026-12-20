@@ -1,18 +1,18 @@
 {
- "generated": "2026-12-19T06:59:26+01:00",
- "today": "2026-12-19",
+ "generated": "2026-12-20T05:18:07+01:00",
+ "today": "2026-12-20",
  "stages": {
   "scout": "ok",
   "analyst": "ok",
   "builder": "ok",
   "brief": "pending"
  },
- "raw_records_latest": 195,
- "raw_file": "2026-12-19.jsonl",
+ "raw_records_latest": 350,
+ "raw_file": "2026-12-20.jsonl",
  "pains_in_db": 9,
  "pains_kept_latest": 0,
  "ideas_pitched_total": 9,
- "latest_brief": "2026-12-19",
+ "latest_brief": "2026-12-20",
  "top_pains": [
   {
    "title": "Kleine Handwerker/Freelancer zahlen für mobile Rechnungs-Apps mit Abo-Fallen, Bugs und ohne Support",
@@ -43,16 +43,16 @@
  "sources_ok": 19,
  "sources_total": 23,
  "quality_latest": {
-  "date": "2026-12-19",
-  "raw_records": 195,
-  "unique": 195,
-  "useful": 181,
-  "useful_share": 0.928,
+  "date": "2026-12-20",
+  "raw_records": 350,
+  "unique": 350,
+  "useful": 336,
+  "useful_share": 0.96,
   "near_duplicates": 0,
-  "digest_shown": 26,
-  "evidence_used": 6,
-  "digest_shown_share": 0.144,
-  "evidence_used_share": 0.033
+  "digest_shown": 70,
+  "evidence_used": 15,
+  "digest_shown_share": 0.208,
+  "evidence_used_share": 0.045
  },
  "recurring_pains": [
   {
@@ -63,37 +63,37 @@
   {
    "id": "app-update-broke-settings",
    "nights_seen": 20,
-   "trend": "stabil"
-  },
-  {
-   "id": "travel-platform-cancellation-charge",
-   "nights_seen": 18,
-   "trend": "stabil"
-  },
-  {
-   "id": "gallery-app-forced-ads",
-   "nights_seen": 18,
-   "trend": "stabil"
+   "trend": "verschwunden"
   },
   {
    "id": "smarthome-app-update-broken-de",
    "nights_seen": 17,
-   "trend": "stabil"
-  },
-  {
-   "id": "gallery-photos-disappear-android",
-   "nights_seen": 16,
-   "trend": "steigend"
+   "trend": "verschwunden"
   },
   {
    "id": "etsy-seller-app-buggy",
-   "nights_seen": 16,
+   "nights_seen": 15,
    "trend": "stabil"
   },
   {
-   "id": "shopify-support-unreachable",
-   "nights_seen": 13,
+   "id": "shop-app-order-tracking-broken",
+   "nights_seen": 14,
+   "trend": "steigend"
+  },
+  {
+   "id": "str-guest-inquiry-date-blocking",
+   "nights_seen": 12,
+   "trend": "verschwunden"
+  },
+  {
+   "id": "google-calendar-icon-date-widget-bug",
+   "nights_seen": 12,
    "trend": "stabil"
+  },
+  {
+   "id": "travel-platform-cancellation-charge",
+   "nights_seen": 12,
+   "trend": "verschwunden"
   },
   {
    "id": "smb-ads-money-wasted",
@@ -103,7 +103,7 @@
   {
    "id": "meta-business-suite-posting-bugs",
    "nights_seen": 11,
-   "trend": "stabil"
+   "trend": "verschwunden"
   }
  ],
  "pipeline": {

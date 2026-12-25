@@ -1,18 +1,18 @@
 {
- "generated": "2026-12-24T06:55:12+01:00",
- "today": "2026-12-24",
+ "generated": "2026-12-25T05:25:47+01:00",
+ "today": "2026-12-25",
  "stages": {
   "scout": "partial",
   "analyst": "ok",
   "builder": "ok",
   "brief": "pending"
  },
- "raw_records_latest": 102,
- "raw_file": "2026-12-24.jsonl",
+ "raw_records_latest": 60,
+ "raw_file": "2026-12-25.jsonl",
  "pains_in_db": 9,
  "pains_kept_latest": 0,
  "ideas_pitched_total": 9,
- "latest_brief": "2026-12-24",
+ "latest_brief": "2026-12-25",
  "top_pains": [
   {
    "title": "Kleine Handwerker/Freelancer zahlen für mobile Rechnungs-Apps mit Abo-Fallen, Bugs und ohne Support",
@@ -43,16 +43,16 @@
  "sources_ok": 19,
  "sources_total": 23,
  "quality_latest": {
-  "date": "2026-12-24",
-  "raw_records": 102,
-  "unique": 102,
-  "useful": 95,
-  "useful_share": 0.931,
+  "date": "2026-12-25",
+  "raw_records": 60,
+  "unique": 60,
+  "useful": 57,
+  "useful_share": 0.95,
   "near_duplicates": 0,
-  "digest_shown": 7,
-  "evidence_used": 6,
-  "digest_shown_share": 0.074,
-  "evidence_used_share": 0.063
+  "digest_shown": 15,
+  "evidence_used": 10,
+  "digest_shown_share": 0.263,
+  "evidence_used_share": 0.175
  },
  "recurring_pains": [
   {
@@ -66,14 +66,14 @@
    "trend": "stabil"
   },
   {
+   "id": "smarthome-app-update-broken-de",
+   "nights_seen": 18,
+   "trend": "stabil"
+  },
+  {
    "id": "travel-platform-cancellation-charge",
    "nights_seen": 17,
    "trend": "verschwunden"
-  },
-  {
-   "id": "smarthome-app-update-broken-de",
-   "nights_seen": 17,
-   "trend": "stabil"
   },
   {
    "id": "gallery-app-forced-ads",
@@ -81,28 +81,28 @@
    "trend": "verschwunden"
   },
   {
-   "id": "gallery-photos-disappear-android",
-   "nights_seen": 13,
-   "trend": "steigend"
-  },
-  {
    "id": "etsy-seller-app-buggy",
    "nights_seen": 13,
    "trend": "stabil"
   },
   {
-   "id": "shop-app-order-tracking-broken",
+   "id": "gallery-photos-disappear-android",
    "nights_seen": 12,
    "trend": "verschwunden"
   },
   {
-   "id": "meta-business-suite-posting-bugs",
-   "nights_seen": 12,
-   "trend": "steigend"
+   "id": "shop-app-order-tracking-broken",
+   "nights_seen": 11,
+   "trend": "verschwunden"
   },
   {
    "id": "google-calendar-icon-date-widget-bug",
-   "nights_seen": 12,
+   "nights_seen": 11,
+   "trend": "stabil"
+  },
+  {
+   "id": "meta-business-suite-inbox-broken",
+   "nights_seen": 10,
    "trend": "stabil"
   }
  ],

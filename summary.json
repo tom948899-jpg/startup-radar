@@ -1,18 +1,18 @@
 {
- "generated": "2026-12-25T07:00:15+01:00",
- "today": "2026-12-25",
+ "generated": "2026-12-26T05:21:49+01:00",
+ "today": "2026-12-26",
  "stages": {
-  "scout": "partial",
+  "scout": "ok",
   "analyst": "ok",
   "builder": "ok",
   "brief": "pending"
  },
- "raw_records_latest": 60,
- "raw_file": "2026-12-25.jsonl",
+ "raw_records_latest": 539,
+ "raw_file": "2026-12-26.jsonl",
  "pains_in_db": 9,
  "pains_kept_latest": 0,
  "ideas_pitched_total": 9,
- "latest_brief": "2026-12-25",
+ "latest_brief": "2026-12-26",
  "top_pains": [
   {
    "title": "Kleine Handwerker/Freelancer zahlen für mobile Rechnungs-Apps mit Abo-Fallen, Bugs und ohne Support",
@@ -43,52 +43,52 @@
  "sources_ok": 19,
  "sources_total": 23,
  "quality_latest": {
-  "date": "2026-12-25",
-  "raw_records": 60,
-  "unique": 60,
-  "useful": 57,
-  "useful_share": 0.95,
+  "date": "2026-12-26",
+  "raw_records": 539,
+  "unique": 539,
+  "useful": 506,
+  "useful_share": 0.939,
   "near_duplicates": 0,
-  "digest_shown": 15,
-  "evidence_used": 10,
-  "digest_shown_share": 0.263,
-  "evidence_used_share": 0.175
+  "digest_shown": 65,
+  "evidence_used": 31,
+  "digest_shown_share": 0.128,
+  "evidence_used_share": 0.061
  },
  "recurring_pains": [
   {
    "id": "subscription-trial-forgot-cancel",
-   "nights_seen": 22,
-   "trend": "stabil"
+   "nights_seen": 21,
+   "trend": "verschwunden"
   },
   {
    "id": "app-update-broke-settings",
-   "nights_seen": 20,
-   "trend": "stabil"
-  },
-  {
-   "id": "smarthome-app-update-broken-de",
-   "nights_seen": 18,
+   "nights_seen": 19,
    "trend": "stabil"
   },
   {
    "id": "travel-platform-cancellation-charge",
    "nights_seen": 17,
-   "trend": "verschwunden"
+   "trend": "stabil"
+  },
+  {
+   "id": "smarthome-app-update-broken-de",
+   "nights_seen": 17,
+   "trend": "stabil"
   },
   {
    "id": "gallery-app-forced-ads",
    "nights_seen": 16,
-   "trend": "verschwunden"
+   "trend": "steigend"
   },
   {
-   "id": "etsy-seller-app-buggy",
-   "nights_seen": 13,
+   "id": "shopify-cancel-billing-support",
+   "nights_seen": 16,
    "trend": "stabil"
   },
   {
    "id": "gallery-photos-disappear-android",
    "nights_seen": 12,
-   "trend": "verschwunden"
+   "trend": "stabil"
   },
   {
    "id": "shop-app-order-tracking-broken",
@@ -96,13 +96,13 @@
    "trend": "verschwunden"
   },
   {
-   "id": "google-calendar-icon-date-widget-bug",
+   "id": "meta-business-suite-inbox-broken",
    "nights_seen": 11,
    "trend": "stabil"
   },
   {
-   "id": "meta-business-suite-inbox-broken",
-   "nights_seen": 10,
+   "id": "meta-business-suite-posting-bugs",
+   "nights_seen": 11,
    "trend": "stabil"
   }
  ],

@@ -1,18 +1,18 @@
 {
- "generated": "2026-12-27T10:30:50+01:00",
- "today": "2026-12-27",
+ "generated": "2026-12-28T05:22:38+01:00",
+ "today": "2026-12-28",
  "stages": {
   "scout": "partial",
   "analyst": "ok",
   "builder": "ok",
-  "brief": "ok"
+  "brief": "pending"
  },
- "raw_records_latest": 155,
- "raw_file": "2026-12-27.jsonl",
+ "raw_records_latest": 670,
+ "raw_file": "2026-12-28.jsonl",
  "pains_in_db": 9,
  "pains_kept_latest": 0,
  "ideas_pitched_total": 9,
- "latest_brief": "2026-12-27",
+ "latest_brief": "2026-12-28",
  "top_pains": [
   {
    "title": "Kleine Handwerker/Freelancer zahlen für mobile Rechnungs-Apps mit Abo-Fallen, Bugs und ohne Support",
@@ -43,16 +43,16 @@
  "sources_ok": 19,
  "sources_total": 23,
  "quality_latest": {
-  "date": "2026-12-27",
-  "raw_records": 155,
-  "unique": 155,
-  "useful": 152,
-  "useful_share": 0.981,
+  "date": "2026-12-28",
+  "raw_records": 670,
+  "unique": 670,
+  "useful": 659,
+  "useful_share": 0.984,
   "near_duplicates": 0,
-  "digest_shown": 27,
-  "evidence_used": 18,
-  "digest_shown_share": 0.178,
-  "evidence_used_share": 0.118
+  "digest_shown": 63,
+  "evidence_used": 28,
+  "digest_shown_share": 0.096,
+  "evidence_used_share": 0.042
  },
  "recurring_pains": [
   {
@@ -61,13 +61,23 @@
    "trend": "steigend"
   },
   {
-   "id": "app-update-broke-settings",
-   "nights_seen": 19,
-   "trend": "steigend"
+   "id": "b1-generic-worst-booking-cluster",
+   "nights_seen": 20,
+   "trend": "stabil"
   },
   {
-   "id": "travel-platform-cancellation-charge",
-   "nights_seen": 18,
+   "id": "b2-travel-customer-service-frustration",
+   "nights_seen": 19,
+   "trend": "stabil"
+  },
+  {
+   "id": "app-update-broke-settings",
+   "nights_seen": 19,
+   "trend": "stabil"
+  },
+  {
+   "id": "b3-airbnb-booksy-scam-cluster",
+   "nights_seen": 17,
    "trend": "steigend"
   },
   {
@@ -83,26 +93,16 @@
   {
    "id": "shopify-cancel-billing-support",
    "nights_seen": 14,
-   "trend": "stabil"
+   "trend": "steigend"
+  },
+  {
+   "id": "shop-app-order-tracking-broken",
+   "nights_seen": 12,
+   "trend": "steigend"
   },
   {
    "id": "event-ticket-refund-support",
    "nights_seen": 12,
-   "trend": "stabil"
-  },
-  {
-   "id": "gallery-photos-disappear-android",
-   "nights_seen": 12,
-   "trend": "stabil"
-  },
-  {
-   "id": "meta-business-suite-inbox-broken",
-   "nights_seen": 11,
-   "trend": "stabil"
-  },
-  {
-   "id": "ebay-kleinanzeigen-search-update-de",
-   "nights_seen": 11,
    "trend": "stabil"
   }
  ],

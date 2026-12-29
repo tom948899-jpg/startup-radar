@@ -1,18 +1,18 @@
 {
- "generated": "2026-12-28T06:56:47+01:00",
- "today": "2026-12-28",
+ "generated": "2026-12-29T05:17:24+01:00",
+ "today": "2026-12-29",
  "stages": {
   "scout": "partial",
   "analyst": "ok",
   "builder": "ok",
   "brief": "pending"
  },
- "raw_records_latest": 670,
- "raw_file": "2026-12-28.jsonl",
+ "raw_records_latest": 149,
+ "raw_file": "2026-12-29.jsonl",
  "pains_in_db": 9,
  "pains_kept_latest": 0,
  "ideas_pitched_total": 9,
- "latest_brief": "2026-12-28",
+ "latest_brief": "2026-12-29",
  "top_pains": [
   {
    "title": "Kleine Handwerker/Freelancer zahlen für mobile Rechnungs-Apps mit Abo-Fallen, Bugs und ohne Support",
@@ -42,28 +42,29 @@
  ],
  "sources_ok": 19,
  "sources_total": 23,
+ "sources_checked_date": "2026-11-12",
  "quality_latest": {
-  "date": "2026-12-28",
-  "raw_records": 670,
-  "unique": 670,
-  "useful": 659,
-  "useful_share": 0.984,
+  "date": "2026-12-29",
+  "raw_records": 149,
+  "unique": 149,
+  "useful": 106,
+  "useful_share": 0.711,
   "near_duplicates": 0,
-  "digest_shown": 63,
-  "evidence_used": 28,
-  "digest_shown_share": 0.096,
-  "evidence_used_share": 0.042
+  "digest_shown": 11,
+  "evidence_used": 9,
+  "digest_shown_share": 0.104,
+  "evidence_used_share": 0.085
  },
  "recurring_pains": [
   {
    "id": "subscription-trial-forgot-cancel",
    "nights_seen": 22,
-   "trend": "steigend"
+   "trend": "stabil"
   },
   {
    "id": "b1-generic-worst-booking-cluster",
    "nights_seen": 20,
-   "trend": "stabil"
+   "trend": "steigend"
   },
   {
    "id": "b2-travel-customer-service-frustration",
@@ -71,34 +72,34 @@
    "trend": "stabil"
   },
   {
-   "id": "app-update-broke-settings",
+   "id": "travel-platform-cancellation-charge",
    "nights_seen": 19,
-   "trend": "stabil"
-  },
-  {
-   "id": "b3-airbnb-booksy-scam-cluster",
-   "nights_seen": 17,
    "trend": "steigend"
   },
   {
-   "id": "smarthome-app-update-broken-de",
+   "id": "app-update-broke-settings",
+   "nights_seen": 18,
+   "trend": "verschwunden"
+  },
+  {
+   "id": "gallery-app-forced-ads",
    "nights_seen": 17,
    "trend": "stabil"
   },
   {
-   "id": "gallery-app-forced-ads",
+   "id": "smarthome-app-update-broken-de",
    "nights_seen": 16,
    "trend": "stabil"
   },
   {
    "id": "shopify-cancel-billing-support",
-   "nights_seen": 14,
-   "trend": "steigend"
+   "nights_seen": 15,
+   "trend": "stabil"
   },
   {
-   "id": "shop-app-order-tracking-broken",
-   "nights_seen": 12,
-   "trend": "steigend"
+   "id": "b3-airbnb-booksy-scam-cluster",
+   "nights_seen": 15,
+   "trend": "stabil"
   },
   {
    "id": "event-ticket-refund-support",

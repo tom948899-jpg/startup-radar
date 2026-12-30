@@ -1,18 +1,18 @@
 {
- "generated": "2026-12-29T07:01:06+01:00",
- "today": "2026-12-29",
+ "generated": "2026-12-30T05:16:51+01:00",
+ "today": "2026-12-30",
  "stages": {
   "scout": "partial",
   "analyst": "ok",
   "builder": "ok",
   "brief": "pending"
  },
- "raw_records_latest": 149,
- "raw_file": "2026-12-29.jsonl",
+ "raw_records_latest": 353,
+ "raw_file": "2026-12-30.jsonl",
  "pains_in_db": 9,
  "pains_kept_latest": 0,
  "ideas_pitched_total": 9,
- "latest_brief": "2026-12-29",
+ "latest_brief": "2026-12-30",
  "top_pains": [
   {
    "title": "Kleine Handwerker/Freelancer zahlen für mobile Rechnungs-Apps mit Abo-Fallen, Bugs und ohne Support",
@@ -44,42 +44,32 @@
  "sources_total": 23,
  "sources_checked_date": "2026-11-12",
  "quality_latest": {
-  "date": "2026-12-29",
-  "raw_records": 149,
-  "unique": 149,
-  "useful": 106,
-  "useful_share": 0.711,
+  "date": "2026-12-30",
+  "raw_records": 353,
+  "unique": 353,
+  "useful": 323,
+  "useful_share": 0.915,
   "near_duplicates": 0,
-  "digest_shown": 11,
-  "evidence_used": 9,
-  "digest_shown_share": 0.104,
-  "evidence_used_share": 0.085
+  "digest_shown": 64,
+  "evidence_used": 16,
+  "digest_shown_share": 0.198,
+  "evidence_used_share": 0.05
  },
  "recurring_pains": [
   {
    "id": "subscription-trial-forgot-cancel",
    "nights_seen": 22,
-   "trend": "stabil"
+   "trend": "steigend"
   },
   {
    "id": "b1-generic-worst-booking-cluster",
-   "nights_seen": 20,
-   "trend": "steigend"
-  },
-  {
-   "id": "b2-travel-customer-service-frustration",
-   "nights_seen": 19,
+   "nights_seen": 21,
    "trend": "stabil"
   },
   {
-   "id": "travel-platform-cancellation-charge",
-   "nights_seen": 19,
-   "trend": "steigend"
-  },
-  {
-   "id": "app-update-broke-settings",
-   "nights_seen": 18,
-   "trend": "verschwunden"
+   "id": "b2-travel-customer-service-frustration",
+   "nights_seen": 17,
+   "trend": "stabil"
   },
   {
    "id": "gallery-app-forced-ads",
@@ -87,13 +77,18 @@
    "trend": "stabil"
   },
   {
-   "id": "smarthome-app-update-broken-de",
-   "nights_seen": 16,
+   "id": "app-update-broke-settings",
+   "nights_seen": 17,
    "trend": "stabil"
   },
   {
    "id": "shopify-cancel-billing-support",
-   "nights_seen": 15,
+   "nights_seen": 16,
+   "trend": "steigend"
+  },
+  {
+   "id": "smarthome-app-update-broken-de",
+   "nights_seen": 16,
    "trend": "stabil"
   },
   {
@@ -103,6 +98,11 @@
   },
   {
    "id": "event-ticket-refund-support",
+   "nights_seen": 13,
+   "trend": "stabil"
+  },
+  {
+   "id": "meta-business-suite-inbox-broken",
    "nights_seen": 12,
    "trend": "stabil"
   }

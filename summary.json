@@ -1,18 +1,18 @@
 {
- "generated": "2027-01-01T06:55:13+01:00",
- "today": "2027-01-01",
+ "generated": "2027-01-02T05:21:11+01:00",
+ "today": "2027-01-02",
  "stages": {
   "scout": "partial",
   "analyst": "ok",
   "builder": "ok",
   "brief": "pending"
  },
- "raw_records_latest": 153,
- "raw_file": "2027-01-01.jsonl",
+ "raw_records_latest": 268,
+ "raw_file": "2027-01-02.jsonl",
  "pains_in_db": 9,
  "pains_kept_latest": 0,
  "ideas_pitched_total": 9,
- "latest_brief": "2027-01-01",
+ "latest_brief": "2027-01-02",
  "top_pains": [
   {
    "title": "Kleine Handwerker/Freelancer zahlen für mobile Rechnungs-Apps mit Abo-Fallen, Bugs und ohne Support",
@@ -44,67 +44,67 @@
  "sources_total": 23,
  "sources_checked_date": "2026-11-12",
  "quality_latest": {
-  "date": "2027-01-01",
-  "raw_records": 153,
-  "unique": 153,
-  "useful": 138,
-  "useful_share": 0.902,
+  "date": "2027-01-02",
+  "raw_records": 268,
+  "unique": 268,
+  "useful": 148,
+  "useful_share": 0.552,
   "near_duplicates": 0,
-  "digest_shown": 18,
-  "evidence_used": 9,
-  "digest_shown_share": 0.13,
-  "evidence_used_share": 0.065
+  "digest_shown": 29,
+  "evidence_used": 17,
+  "digest_shown_share": 0.196,
+  "evidence_used_share": 0.115
  },
  "recurring_pains": [
   {
-   "id": "b1-generic-worst-booking-cluster",
-   "nights_seen": 23,
+   "id": "subscription-trial-forgot-cancel",
+   "nights_seen": 18,
    "trend": "steigend"
   },
   {
-   "id": "subscription-trial-forgot-cancel",
-   "nights_seen": 20,
+   "id": "meta-business-suite-inbox-broken",
+   "nights_seen": 11,
    "trend": "verschwunden"
   },
   {
-   "id": "travel-platform-cancellation-charge",
-   "nights_seen": 20,
+   "id": "etsy-seller-app-buggy",
+   "nights_seen": 10,
+   "trend": "stabil"
+  },
+  {
+   "id": "shop-app-order-tracking-broken",
+   "nights_seen": 9,
+   "trend": "verschwunden"
+  },
+  {
+   "id": "booksy-boost-fees-salon-booking",
+   "nights_seen": 9,
+   "trend": "stabil"
+  },
+  {
+   "id": "budget-app-sync-forecast",
+   "nights_seen": 8,
    "trend": "steigend"
+  },
+  {
+   "id": "b1-generic-worst-booking-cluster",
+   "nights_seen": 8,
+   "trend": "verschwunden"
   },
   {
    "id": "b2-travel-customer-service-frustration",
-   "nights_seen": 19,
-   "trend": "steigend"
-  },
-  {
-   "id": "gallery-app-forced-ads",
-   "nights_seen": 18,
+   "nights_seen": 8,
    "trend": "verschwunden"
   },
   {
-   "id": "app-update-broke-settings",
-   "nights_seen": 17,
-   "trend": "steigend"
-  },
-  {
-   "id": "shopify-cancel-billing-support",
-   "nights_seen": 16,
+   "id": "google-calendar-tasks-unhide-bug",
+   "nights_seen": 8,
    "trend": "verschwunden"
   },
   {
-   "id": "b3-airbnb-booksy-scam-cluster",
-   "nights_seen": 15,
+   "id": "meta-business-suite-posting-bugs",
+   "nights_seen": 8,
    "trend": "stabil"
-  },
-  {
-   "id": "smarthome-app-update-broken-de",
-   "nights_seen": 13,
-   "trend": "stabil"
-  },
-  {
-   "id": "event-ticket-refund-support",
-   "nights_seen": 12,
-   "trend": "verschwunden"
   }
  ],
  "pipeline": {
